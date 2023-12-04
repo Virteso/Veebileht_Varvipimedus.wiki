@@ -1,6 +1,6 @@
 ## Üldiselt
 
-Kuna leht on mõeldud värvipimeduse kohta info jagamiseks ja selle testimiseks, siis on disain tehtud minimaalselt ja kontrastselt.
+Kuna leht on mõeldud värvipimeduse kohta info jagamiseks ja selle testimiseks, siis on disain tehtud minimaalseks ja kontrastseks.
 
 ## Menüü
 
