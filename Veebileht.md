@@ -10,6 +10,6 @@ Selle projekti raames olid eesmärkideks luua veebileht, kus saab teha järgneva
 
 ## Teised lehed wikis
 
-* (Disain)[]
-* (Test)[https://github.com/Virteso/Veebileht_Varvipimedus/wiki/V%C3%A4rvipimeduse-test]
-* (Infolehed)[]
+* [Disain]()
+* [Test](https://github.com/Virteso/Veebileht_Varvipimedus/wiki/V%C3%A4rvipimeduse-test)
+* [Infolehed]()
