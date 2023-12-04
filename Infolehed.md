@@ -4,6 +4,6 @@ Infolehtedel on põhjalikumalt infot värvipimeduse olemuse ja selle tüüpide k
 
 ## Ülesehitus
 
-Infolehtedel on peamine leht, kus kirjeldatakse tavalist nägemist ja erineevaid värvipimeduse tüüpe.
+Infolehtedel on peamine leht, kus kirjeldatakse tavalist nägemist ja erinevaid värvipimeduse tüüpe.
 
 Lisaks on veel puna- ja rohepimeduse, sinipimeduse ja täieliku värvipimeduse lehed, kus on täpsemalt iga tüübi kohta infot.
