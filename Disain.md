@@ -4,7 +4,7 @@ Kuna lehed on mõeldud värvipimeduse kohta info jagamiseks ja selle testimiseks
 
 ## Menüü
 
-Teistele lehtedele lihtsamini ligi pääsemiseks on iga lehe ülemises osas menüü, teistele lehtedele pääsemiseks.
+Teistele lehtedele lihtsamini ligi pääsemiseks on iga lehe ülemises osas menüü, mille abil on lihtsam erinevate lehtede vahel liikuda.
 
 ## Pealeht
 
