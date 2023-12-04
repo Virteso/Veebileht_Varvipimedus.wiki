@@ -1,0 +1,19 @@
+## Üldiselt
+
+Kuna leht on mõeldud värvipimeduse kohta info jagamiseks ja selle testimiseks, siis on disain tehtud minimaalselt ja kontrastselt.
+
+## Menüü
+
+Teistele lehtedele lihtsamini ligi pääsemiseks on iga lehe ülemises osas menüü, teistele lehtedele pääsemiseks.
+
+## Pealeht
+
+Pealehel on lühidalt infot värvipimeduse kohta ja lingid testile ning infolehtedele.
+
+## Test
+
+Testi lehel kuvatakse ülesanded, mida pead testi läbimisel täitma ja keskel on testi sisu.
+
+## Infolehed
+
+Infolehtedel on pikemalt lahti seletatud, mis värvipimedus on ja selle erinevad tüübid
